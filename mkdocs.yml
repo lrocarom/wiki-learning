@@ -66,6 +66,12 @@ nav:
       - Algoritmos:
           - algoritmos/index.md
           - Ordenación: algoritmos/ordenacion/index.md
+      - Criptografía:
+          - criptografia/index.md
+          - AES: criptografia/aes.md
+          - SHA: criptografia/sha.md
+          - RSA: criptografia/rsa.md
+          - ECC: criptografia/ecc.md
   - Plantillas:
       - plantillas/investigacion.md
   - Etiquetas: etiquetas.md

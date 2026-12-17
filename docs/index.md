@@ -47,4 +47,5 @@ Bienvenido. Aquí documento mis investigaciones con **texto, diagramas y código
 
 | Fecha | Investigación | Estado |
 |-------|---------------|--------|
+| 2026-12 | [Algoritmos de criptografía: AES, SHA, RSA y ECC](criptografia/index.md) | 📝 En curso |
 | 2026-12 | [Rendimiento de algoritmos de ordenación](algoritmos/ordenacion/index.md) | ✅ Terminada |
