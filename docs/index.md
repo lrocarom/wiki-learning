@@ -47,5 +47,6 @@ Bienvenido. Aquí documento mis investigaciones con **texto, diagramas y código
 
 | Fecha | Investigación | Estado |
 |-------|---------------|--------|
-| 2026-12 | [Algoritmos de criptografía: AES, SHA, RSA y ECC](criptografia/index.md) | 📝 En curso |
+| 2026-12 | [Seguridad embebida: ruta de aprendizaje](seguridad-embebida/index.md) | 📝 En curso |
+| 2026-12 | [Algoritmos de criptografía: AES, SHA, RSA y ECC](seguridad-embebida/criptografia/index.md) | 📝 En curso |
 | 2026-12 | [Rendimiento de algoritmos de ordenación](algoritmos/ordenacion/index.md) | ✅ Terminada |

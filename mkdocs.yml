@@ -66,12 +66,31 @@ nav:
       - Algoritmos:
           - algoritmos/index.md
           - Ordenación: algoritmos/ordenacion/index.md
-      - Criptografía:
-          - criptografia/index.md
-          - AES: criptografia/aes.md
-          - SHA: criptografia/sha.md
-          - RSA: criptografia/rsa.md
-          - ECC: criptografia/ecc.md
+      - Seguridad embebida:
+          - seguridad-embebida/index.md
+          - C/C++ embebido: seguridad-embebida/c-embebido.md
+          - Criptografía:
+              - seguridad-embebida/criptografia/index.md
+              - AES: seguridad-embebida/criptografia/aes.md
+              - SHA: seguridad-embebida/criptografia/sha.md
+              - RSA: seguridad-embebida/criptografia/rsa.md
+              - ECC: seguridad-embebida/criptografia/ecc.md
+              - Matemáticas: seguridad-embebida/criptografia/aritmetica.md
+              - Implementación desde cero: seguridad-embebida/criptografia/implementacion.md
+          - Ataques y contramedidas:
+              - Canal lateral: seguridad-embebida/contramedidas/canal-lateral.md
+              - Inyección de fallos: seguridad-embebida/contramedidas/inyeccion-fallos.md
+              - Contramedidas: seguridad-embebida/contramedidas/contramedidas.md
+          - Hardening: seguridad-embebida/hardening.md
+          - ARM y sistemas seguros:
+              - Arquitectura ARM: seguridad-embebida/arm/arquitectura.md
+              - TrustZone: seguridad-embebida/arm/trustzone.md
+              - Secure boot: seguridad-embebida/arm/secure-boot.md
+          - Arquitectura de seguridad:
+              - Threat modelling: seguridad-embebida/arquitectura/threat-modeling.md
+              - Vulnerabilidades: seguridad-embebida/arquitectura/vulnerabilidades.md
+              - Estándares: seguridad-embebida/arquitectura/normativas.md
+          - Comunicación técnica: seguridad-embebida/comunicacion.md
   - Plantillas:
       - plantillas/investigacion.md
   - Etiquetas: etiquetas.md
